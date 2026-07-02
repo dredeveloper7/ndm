@@ -10,7 +10,6 @@ const navLinks = [
   { href: "#about", label: "About" },
   { href: "#life", label: "Life at NewDay" },
   { href: "#connect", label: "Connect" },
-  { href: "#events", label: "Events" },
   { href: "#location", label: "Location" },
 ];
 
